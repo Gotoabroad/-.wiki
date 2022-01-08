@@ -39,3 +39,26 @@ age=age+1; // 변수의 값을 1 증가시키는 방법<br>
 -> age=15;<br>
 System.out.println(age); // 변수 age의 값을 출력 <br>
 System.out.println(15); // 15가 출력됨
+
+***
+## 2-2. 변수의 타입?
+
+### 1. 변수의 타입
+* 변수의 타입은 저장할 값의 타입에 의해 결정된다.<br>
+int age=25; (O) <br>
+int age=3.14; (X) // int는 정수타입인데 3.14는 실수이므로<br>
+
+* 저장할 값의 타입과 일치하는 타입으로 변수를 선언<br>
+char ch = '가' // char는 문자 타입<br>
+double pi = 3.14 // double은 실수 타입<br>
+
+### 2. 값의 타입
+* 값 (data) // 총 8개이며, 기본형이라고도 함<br>
+문자 - char<br>
+정수 - byte, short, int, long // 주로 int가 많이 쓰임<br>
+실수 - float, double<br>
+논리 - boolean(true, false 저장 가능)<br>
+
+***
+
+## 2-3. 변수, 상수, 리터럴
