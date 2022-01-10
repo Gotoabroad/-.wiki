@@ -53,11 +53,9 @@ char ch = '가' // char는 문자 타입<br>
 double pi = 3.14 // double은 실수 타입<br>
 
 ### 2. 값의 타입
-* 값 (data) // 총 8개이며, 기본형이라고도 함<br>
-문자 - char<br>
-정수 - byte, short, int, long // 주로 int가 많이 쓰임<br>
-실수 - float, double<br>
-논리 - boolean(true, false 저장 가능)<br>
+* 문자 : char
+* 숫자 : 정수(byte, short, int, long), 실수 (float, double)
+* 논리 : boolean(true, false)
 
 ***
 
@@ -101,9 +99,11 @@ System.out.println(1e3); // 1000.0로 출력
 char ch = 'A'; // OK   
 char ch = 'AB'; // 에러   
 String s = "ABC"; // 문자열(연속된 여러문자)
-```String은 원래 클래스임. 
+```
+String은 원래 클래스임. 
 String s2=new string("ABC"); 가 본래 형태
-그런데 워낙 자주 쓰다보니 저렇게 간단하게 쓰게 된 것```
+그런데 워낙 자주 쓰다보니 저렇게 간단하게 쓰게 된 것
+```
 
 String s = "A"; // OK   
 String s = ""; // 빈 문자열   
@@ -113,8 +113,7 @@ String s1 = "A" + "B"; // 두 문자의 결합 "AB"
 String s1 = "" + 7 // 숫자 7이 문자 "7"로 변환되어 "7"이 출력**(숫자를 문자열로 변환하는 방법)**   
 
 * 문자열 결합은 왼쪽에서 오른쪽으로 진행되기 때문에,   
-순서에 따라 전혀 다른 결과가 나올 수 있다.
-
+순서에 따라 전혀 다른 결과가 나올 수 있다.  
 ""+7+7 -> "7"+7 -> "7"+"7" -> "77"    
 (문자열 + any type -> 문자열)   
 7+7+"" -> 14+"" -> "14"+"" -> "14"
@@ -122,3 +121,23 @@ String s1 = "" + 7 // 숫자 7이 문자 "7"로 변환되어 "7"이 출력**(숫
 
 ***
 ## 2-6. 두 변수의 값 바꾸기
+```
+int x=10, y=20;
+int z;
+z=x; // z=10
+x=y; // x=20
+y=z; // y=10 빈 컵과 우유, 물이라고 생각하기
+System.out.println("x="+x);
+System.out.println("y="+y); // x=20, y=10 출력
+```
+
+***
+
+## 2-7. 기본형과 참조형
+* 기본형(Primitive type)<br>오직 8개(boolean, char, byte, short, int, long, float, double)<br>실제 값을 저장
+* 참조형(Reference type)<br>무한대. 기본형을 제외한 나머지(String, System 등)<br>메모리 주소를 저장(4byte 또는 8byte)
+```
+Date today; // 참조형 변수 today를 선언
+today = new date(); // new Date(); -> 객체 생성. 그리고 today에 객체의 주소를 저장하는 것.
+// 생성된 객체의 주소가 100번지라면 today에는 100이 저장되는 것임.
+// 아직 객체를 배우지 않았으므로(6장), 참조형 변수는 객체의 주소를 저장하기 위한 것이라는 것만 알아두면 된다.
